@@ -1,0 +1,19 @@
+import { Hero } from '@/components/hero'
+import { About } from '@/components/about'
+import { Skills } from '@/components/skills'
+import { Projects } from '@/components/projects'
+import { Contact } from '@/components/contact'
+import { Blog } from '@/components/blog'
+
+export default function Home() {
+  return (
+    <div className="min-h-screen">
+      <Hero />
+      <About />
+      <Skills />
+      <Projects />
+      <Blog />
+      <Contact />
+    </div>
+  )
+}
